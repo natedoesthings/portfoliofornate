@@ -3,401 +3,142 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nathanael Tesfaye's Portfolio</title>
-  <link rel="stylesheet" href="style.css"/>
-  <link rel="stylesheet" href="mediaqueries.css"/>
-
+  <title>Nathanael Tesfaye</title>
+  <meta name="description" content="Nathanael Tesfaye. Software, photography, modeling, and voice.">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
 </head>
 <body>
-  <nav id="desktop-nav">
-    <div class="logo">Nathanael Tesfaye</div>
-    <div>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-  <nav id="hamburger-nav">
-    <div class="logo">Nathanael Tesfaye</div>
-    <div class="hamburger-menu">
-      <div class="hamburger-icon" onclick="toggleMenu()">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <div class="menu-links">
-        <li><a href="#about" onclick="toggleMenu()">About</a></li>
-        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-      </div>
-    </div>
-  </nav>
-  <section id="profile">
-    <div class="section__pic-container">
-      <img src="./assets/profile-pic-2.png" alt="Nathanael Tesfaye profile picture" />
-    </div>
-    <div class="section__text">
-      <p class="section__text__p1">Hello, I'm</p>
-      <h1 class="title">Nathanael Tesfaye</h1>
-      <p class="section__text__p2">Backend Developer</p>
-      <div class="btn-container">
-        <button
-          class="btn btn-color-2"
-          onclick="window.open('./assets/Nathanael Tesfaye Resume December 2025.pdf')"
-        >
-          Resume
-        </button>
-        <button class="btn btn-color-1" onclick="location.href='./#contact'">
-          Contact Me!
-        </button>
-      </div>
-      <div id="socials-container">
-        <img
-          src="./assets/linkedin.png"
-          alt="My LinkedIn profile"
-          class="icon"
-          onclick="location.href='https://www.linkedin.com/in/nathanaeltesfaye/'"
-        />
-        <img
-          src="./assets/github.png"
-          alt="My Github profile"
-          class="icon"
-          onclick="location.href='https://github.com/natedoesthings'"
-        />
-      </div>
-    </div>
-  </section>
-  <section id="about">
-    <p class="section__text__p1">Get To Know More</p>
-    <h1 class="title">About Me</h1>
-    <div class="section-container">
-      <div class="section__pic-container">
-        <img
-          src="./assets/about-pic.png"
-          alt="Profile picture"
-          class="about-pic"
-        />
-      </div>
-      <div class="about-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <img
-              src="./assets/experience.png"
-              alt="Experience icon"
-              class="icon"
-            />
-            <h3>Experience</h3>
-            <p>2+ year <br />Backend Development</p>
-          </div>
-          <div class="details-container">
-            <img
-              src="./assets/education.png"
-              alt="Education icon"
-              class="icon"
-            />
-            <h3>Education</h3>
-            <p>B.Sc. Bachelors Degree<br />Computer Science and Applied Mathematics</p>
-          </div>
-        </div>
-        <div class="text-container">
-          <p>
-            Hello! I'm Nathanael, a fourth-year Computer Science and Mathematics major with a passion for software engineering. 
-            I thrive on continuous learning and enjoy exploring new technologies. With a strong foundation in programming and problem-solving, 
-            I plan to dive more into back-end programming, whilst furthering my knowledge in web development with a few projects. 
-            Actively seeking internships to enhance my skills!
-          </p>
-        </div>
-      </div>
-    </div>
-    <img
-      src="./assets/arrow.png"
-      alt="Arrow icon"
-      class="icon arrow"
-      onclick="location.href='./#experience'"
-    />
-  </section>
-  <section id="experience">
-    <p class="section__text__p1">Explore My</p>
-    <h1 class="title">Experience</h1>
-    <div class="experience-details-container">
-      <div class="about-containers">
-        <div class="details-container">
-          <h2 class="experience-sub-title">Backend Development</h2>
-          <div class="article-container">
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <div>
-                <h3>Java</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <div>
-                <h3>Python</h3>
-                <p>Advanced</p>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <div>
-                <h3>C++</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <div>
-                <h3>Kotlin</h3>
-                <p>Basic</p>
-                <p style="visibility: hidden;">Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <div>
-                <h3>Swift</h3>
-                <p>Advanced</p>
-                <p style="visibility: hidden;">Experienced</p>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <div>
-                <h3>MongoDB</h3>
-                <p>Intermediate</p>
-                
-              </div>
-            </article>
-          </div>
-        </div>
-        <div class="details-container">
-          <h2 class="experience-sub-title">Frontend Development</h2>
-          <div class="article-container">
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <div>
-                <h3>React JS</h3>
-                <p>Experienced</p>
-                
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <div>
-                <h3>Node JS</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <div>
-                <h3>Express JS</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <div>
-                <h3>Next JS</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </div>
-    <img
-      src="./assets/arrow.png"
-      alt="Arrow icon"
-      class="icon arrow"
-      onclick="location.href='./#projects'"
-    />
-  </section>
-  <section id="projects">
-    <p class="section__text__p1">Browse My Recent</p>
-    <h1 class="title">Projects</h1>
-    <div class="experience-details-container">
-      <div class="about-containers">
-        <div class="details-container color-container">
-          <div class="article-container project-img-container">
-            <img
-              src="./assets/project-1.png"
-              alt="Project 1"
-              class="project-img"
-              data-skills="Python, OpenAI API, NLP"
-            />
-          </div>
-          <h2 class="experience-sub-title project-title">Tik-Tak-AI?</h2>
-          <p>
-            Play against your friends 🙋🏽‍♂️ or against the computer!! 🖥️
-          </p>
-          <p style="visibility: hidden;"> Play against </p>
-          <div class="btn-container">
-            <button
-              class="btn btn-color-2 project-btn"
-              onclick="location.href='https://github.com/natedoesthings/TicTacToeApp'"
-            >
-              Github
-            </button>
-            <button
-              class="btn btn-color-2 project-btn"
-              onclick="location.href='https://drive.google.com/file/d/1qA76r75T_6DzsFecxH3FfEKG8kn9DoL6/view?usp=sharing'"
-            >
-              Live Demo
-            </button>
-          </div>
-        </div>
-        <div class="details-container color-container">
-          <div class="article-container">
-            <img
-              src="./assets/project-2.png"
-              alt="Project 2"
-              class="project-img"
-              data-skills="Python, OpenAI API, NLP"
-            />
-          </div>
-          <h2 class="experience-sub-title project-title">APITesting</h2>
-          <p>
-            Created to help test and build API endpoints for your service. Try the Beta now!
-          </p>
-          <p style="visibility: hidden;"> Play against </p>
-          <p style="visibility: hidden;"> Play against </p>
-          <p style="visibility: hidden;"> Play against </p>
-          <p style="visibility: hidden;"> Play against </p>
-          <div class="btn-container">
-            <button
-              class="btn btn-color-2 project-btn"
-              onclick="location.href='https://github.com/natedoesthings/apitesting-app'"
-            >
-              Github
-            </button>
-            <button
-              class="btn btn-color-2 project-btn"
-              onclick="location.href='https://apitesting-app.vercel.app/'"
-            >
-              Live Demo
-            </button>
-          </div>
-        </div>
-        <div class="details-container color-container">
-          <div class="article-container">
-            <img
-              src="./assets/project-3.jpg"
-              alt="Project 3"
-              class="project-img"
-              data-skills="Python, OpenAI API, NLP"
-            />
-          </div>
-          <h2 class="experience-sub-title project-title">GPT Dream Interpreter</h2>
-          <p>
-            Have your own chatbot read and understand how you feel based on your Dreams! Enter in your dream 
-            and the chatbot will analyze it!
-          </p>
-          <p style="visibility: hidden;"> Play against </p>
-          <div class="btn-container">
-            <button
-              class="btn btn-color-2 project-btn"
-              onclick="location.href='https://github.com/natedoesthings/Dream-Interpreter'"
-            >
-              Github
-            </button>
-            <button
-              class="btn btn-color-2 project-btn"
-              onclick="location.href='https://github.com/natedoesthings/Dream-Interpreter'"
-            >
-              Live Demo
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-    <img
-      src="./assets/arrow.png"
-      alt="Arrow icon"
-      class="icon arrow"
-      onclick="location.href='./#contact'"
-    />
-  </section>
-  <section id="contact">
-    <p class="section__text__p1">Get in Touch</p>
-    <h1 class="title">Contact Me</h1>
-    <div class="contact-info-upper-container">
-      <div class="contact-info-container">
-        <img
-          src="./assets/email.png"
-          alt="Email icon"
-          class="icon contact-icon email-icon"
-        />
-        <p><a href="mailto:nathanaeldtesfaye@gmail.com">Email</a></p>
-      </div>
-      <div class="contact-info-container">
-        <img
-          src="./assets/linkedin.png"
-          alt="LinkedIn icon"
-          class="icon contact-icon"
-        />
-        <p><a href="https://www.linkedin.com/in/nathanaeltesfaye/">LinkedIn</a></p>
-      </div>
-    </div>
-  </section>
-  <footer>
-    <nav>
-      <div class="nav-links-container">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="wordmark" href="index.html">Nathanael Tesfaye</a>
+      <nav aria-label="Primary">
         <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="profiles.html">Profiles</a></li>
         </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="icon-btn theme-btn" type="button" aria-label="Switch to dark appearance">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 3v1.6M12 19.4V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.6M19.4 12H21M4.9 19.1L6 18M18 6l1.1-1.1"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M16.5 13.5A6.5 6.5 0 0 1 10.5 4 7 7 0 1 0 16.5 13.5z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+        </button>
       </div>
-    </nav>
-    <p>Copyright &#169; 2024 Nathanael Tesfaye. All Rights Reserved.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Hello</p>
+        <h1>Nathanael Tesfaye</h1>
+        <p class="hero-line">Software, image, and voice. A brief introduction.</p>
+      </div>
+      <div class="shot" aria-hidden="true">
+        <span>Placeholder image</span>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="section-inner reveal">
+        <p class="eyebrow">About</p>
+        <h2 class="section-title">Two practices, one point of view.</h2>
+        <p class="section-copy">Placeholder copy. Nathanael builds software and keeps a parallel creative practice in photography, modeling, and voice acting. This space is a short introduction while the rest of the site is prepared.</p>
+      </div>
+    </section>
+
+    <section class="creative">
+      <div class="creative-pin">
+        <div class="section-inner reveal">
+          <p class="eyebrow">Profiles</p>
+          <h2 class="section-title">Three books, still in progress.</h2>
+          <p class="section-copy">Photography, modeling, and voice acting will live here as their own collections.</p>
+        </div>
+      </div>
+
+      <article class="book reveal">
+        <div class="book-copy">
+          <p class="eyebrow">01</p>
+          <h3>Photography</h3>
+          <p>Placeholder copy for a photography book. Stills, sequences, and studies in light.</p>
+        </div>
+        <div class="shot" aria-hidden="true">
+          <span>Photography placeholder</span>
+        </div>
+      </article>
+
+      <article class="book reveal">
+        <div class="book-copy">
+          <p class="eyebrow">02</p>
+          <h3>Modeling</h3>
+          <p>Placeholder copy for a modeling book. Portraits, editorials, and selected frames.</p>
+        </div>
+        <div class="shot" aria-hidden="true">
+          <span>Modeling placeholder</span>
+        </div>
+      </article>
+
+      <article class="book reveal">
+        <div class="book-copy">
+          <p class="eyebrow">03</p>
+          <h3>Voice acting</h3>
+          <p>Placeholder copy for a voice acting book. Reels, characters, and selected reads.</p>
+        </div>
+        <div class="shot" aria-hidden="true">
+          <span>Voice acting placeholder</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="section section-alt contact" id="contact">
+      <div class="section-inner reveal">
+        <p class="eyebrow">Contact</p>
+        <h2 class="section-title">Get in touch.</h2>
+        <p class="contact-copy">Placeholder line. Reach out by email, or find Nathanael on LinkedIn and GitHub.</p>
+        <div class="contact-links">
+          <a href="mailto:nathanaeldtesfaye@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/nathanaeltesfaye/">LinkedIn</a>
+          <a href="https://github.com/natedoesthings">GitHub</a>
+          <a href="assets/old/Nathanael%20Tesfaye%20Resume%20December%202025.pdf">Resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="career.html">Career</a>
+        <a href="projects.html">Projects</a>
+        <a href="profiles.html">Profiles</a>
+        <a href="mailto:nathanaeldtesfaye@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/nathanaeltesfaye/">LinkedIn</a>
+        <a href="https://github.com/natedoesthings">GitHub</a>
+      </div>
+      <div class="footer-meta">
+        <p>Copyright 2026 Nathanael Tesfaye.</p>
+        <a href="old/index.html">Previous version</a>
+      </div>
+    </div>
   </footer>
-  <script src="script.js"></script>
+
+  <script src="main.js"></script>
 </body>
 </html>

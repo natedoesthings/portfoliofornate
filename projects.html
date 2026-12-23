@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects · Nathanael Tesfaye</title>
+  <meta name="description" content="Projects. Coming soon.">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="wordmark" href="index.html">Nathanael Tesfaye</a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="career.html">Career</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="profiles.html">Profiles</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="icon-btn theme-btn" type="button" aria-label="Switch to dark appearance">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 3v1.6M12 19.4V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.6M19.4 12H21M4.9 19.1L6 18M18 6l1.1-1.1"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M16.5 13.5A6.5 6.5 0 0 1 10.5 4 7 7 0 1 0 16.5 13.5z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="coming-soon">
+    <div class="coming-soon-inner reveal">
+      <p class="eyebrow">Projects</p>
+      <h1>Coming soon.</h1>
+      <p>This section is being prepared.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="career.html">Career</a>
+        <a href="projects.html">Projects</a>
+        <a href="profiles.html">Profiles</a>
+        <a href="mailto:nathanaeldtesfaye@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/nathanaeltesfaye/">LinkedIn</a>
+        <a href="https://github.com/natedoesthings">GitHub</a>
+      </div>
+      <div class="footer-meta">
+        <p>Copyright 2026 Nathanael Tesfaye.</p>
+        <a href="old/index.html">Previous version</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

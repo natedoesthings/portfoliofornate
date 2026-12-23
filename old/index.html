@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nathanael Tesfaye's Portfolio (Previous Version)</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="mediaqueries.css"/>
+  <style>
+    .deprecated-banner {
+      background: #1d1d1f;
+      color: #f5f5f7;
+      text-align: center;
+      padding: 0.75rem 1rem;
+      font-size: 0.95rem;
+    }
+    .deprecated-banner a,
+    .deprecated-banner a:hover {
+      color: #f5f5f7;
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+      text-decoration-color: #f5f5f7;
+    }
+  </style>
+</head>
+<body>
+  <p class="deprecated-banner">This is the previous version of the site. <a href="../index.html">View the current portfolio</a>.</p>
+  <nav id="desktop-nav">
+    <div class="logo">Nathanael Tesfaye</div>
+    <div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <nav id="hamburger-nav">
+    <div class="logo">Nathanael Tesfaye</div>
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu-links">
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      </div>
+    </div>
+  </nav>
+  <section id="profile">
+    <div class="section__pic-container">
+      <img src="../assets/old/profile-pic-2.png" alt="Nathanael Tesfaye profile picture" />
+    </div>
+    <div class="section__text">
+      <p class="section__text__p1">Hello, I'm</p>
+      <h1 class="title">Nathanael Tesfaye</h1>
+      <p class="section__text__p2">Backend Developer</p>
+      <div class="btn-container"> 
+        <button
+          class="btn btn-color-2"
+          onclick="window.open('../assets/old/Nathanael Tesfaye Resume December 2025.pdf')"
+        >
+          Resume
+        </button>
+        <button class="btn btn-color-1" onclick="location.href='./#contact'">
+          Contact Me!
+        </button>
+      </div>
+      <div id="socials-container">
+        <img
+          src="../assets/old/linkedin.png"
+          alt="My LinkedIn profile"
+          class="icon"
+          onclick="location.href='https://www.linkedin.com/in/nathanaeltesfaye/'"
+        />
+        <img
+          src="../assets/old/github.png"
+          alt="My Github profile"
+          class="icon"
+          onclick="location.href='https://github.com/natedoesthings'"
+        />
+      </div>
+    </div>
+  </section>
+  <section id="about">
+    <p class="section__text__p1">Get To Know More</p>
+    <h1 class="title">About Me</h1>
+    <div class="section-container">
+      <div class="section__pic-container">
+        <img
+          src="../assets/old/about-pic.png"
+          alt="Profile picture"
+          class="about-pic"
+        />
+      </div>
+      <div class="about-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <img
+              src="../assets/old/experience.png"
+              alt="Experience icon"
+              class="icon"
+            />
+            <h3>Experience</h3>
+            <p>2+ year <br />Backend Development</p>
+          </div>
+          <div class="details-container">
+            <img
+              src="../assets/old/education.png"
+              alt="Education icon"
+              class="icon"
+            />
+            <h3>Education</h3>
+            <p>B.Sc. Bachelors Degree<br />Computer Science and Applied Mathematics</p>
+          </div>
+        </div>
+        <div class="text-container">
+          <p>
+            Hello! I'm Nathanael, a fourth-year Computer Science and Mathematics major with a passion for software engineering. 
+            I thrive on continuous learning and enjoy exploring new technologies. With a strong foundation in programming and problem-solving, 
+            I plan to dive more into back-end programming, whilst furthering my knowledge in web development with a few projects. 
+            Actively seeking internships to enhance my skills!
+          </p>
+        </div>
+      </div>
+    </div>
+    <img
+      src="../assets/old/arrow.png"
+      alt="Arrow icon"
+      class="icon arrow"
+      onclick="location.href='./#experience'"
+    />
+  </section>
+  <section id="experience">
+    <p class="section__text__p1">Explore My</p>
+    <h1 class="title">Experience</h1>
+    <div class="experience-details-container">
+      <div class="about-containers">
+        <div class="details-container">
+          <h2 class="experience-sub-title">Backend Development</h2>
+          <div class="article-container">
+            <article>
+              <img
+                src="../assets/old/checkmark.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <div>
+                <h3>Java</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img
+                src="../assets/old/checkmark.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <div>
+                <h3>Python</h3>
+                <p>Advanced</p>
+              </div>
+            </article>
+            <article>
+              <img
+                src="../assets/old/checkmark.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <div>
+                <h3>C++</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img
+                src="../assets/old/checkmark.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <div>
+                <h3>Kotlin</h3>
+                <p>Basic</p>
+                <p style="visibility: hidden;">Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img
+                src="../assets/old/checkmark.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <div>
+                <h3>Swift</h3>
+                <p>Advanced</p>
+                <p style="visibility: hidden;">Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img
+                src="../assets/old/checkmark.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <div>
+                <h3>MongoDB</h3>
+                <p>Intermediate</p>
+                
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="details-container">
+          <h2 class="experience-sub-title">Frontend Development</h2>
+          <div class="article-container">
+            <article>
+              <img
+                src="../assets/old/checkmark.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <div>
+                <h3>React JS</h3>
+                <p>Experienced</p>
+                
+              </div>
+            </article>
+            <article>
+              <img
+                src="../assets/old/checkmark.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <div>
+                <h3>Node JS</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img
+                src="../assets/old/checkmark.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <div>
+                <h3>Express JS</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img
+                src="../assets/old/checkmark.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <div>
+                <h3>Next JS</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+    <img
+      src="../assets/old/arrow.png"
+      alt="Arrow icon"
+      class="icon arrow"
+      onclick="location.href='./#projects'"
+    />
+  </section>
+  <section id="projects">
+    <p class="section__text__p1">Browse My Recent</p>
+    <h1 class="title">Projects</h1>
+    <div class="experience-details-container">
+      <div class="about-containers">
+        <div class="details-container color-container">
+          <div class="article-container project-img-container">
+            <img
+              src="../assets/old/project-1.png"
+              alt="Project 1"
+              class="project-img"
+              data-skills="Python, OpenAI API, NLP"
+            />
+          </div>
+          <h2 class="experience-sub-title project-title">Tik-Tak-AI?</h2>
+          <p>
+            Play against your friends 🙋🏽‍♂️ or against the computer!! 🖥️
+          </p>
+          <p style="visibility: hidden;"> Play against </p>
+          <div class="btn-container">
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="location.href='https://github.com/natedoesthings/TicTacToeApp'"
+            >
+              Github
+            </button>
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="location.href='https://drive.google.com/file/d/1qA76r75T_6DzsFecxH3FfEKG8kn9DoL6/view?usp=sharing'"
+            >
+              Live Demo
+            </button>
+          </div>
+        </div>
+        <div class="details-container color-container">
+          <div class="article-container">
+            <img
+              src="../assets/old/project-2.png"
+              alt="Project 2"
+              class="project-img"
+              data-skills="Python, OpenAI API, NLP"
+            />
+          </div>
+          <h2 class="experience-sub-title project-title">APITesting</h2>
+          <p>
+            Created to help test and build API endpoints for your service. Try the Beta now!
+          </p>
+          <p style="visibility: hidden;"> Play against </p>
+          <p style="visibility: hidden;"> Play against </p>
+          <p style="visibility: hidden;"> Play against </p>
+          <p style="visibility: hidden;"> Play against </p>
+          <div class="btn-container">
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="location.href='https://github.com/natedoesthings/apitesting-app'"
+            >
+              Github
+            </button>
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="location.href='https://apitesting-app.vercel.app/'"
+            >
+              Live Demo
+            </button>
+          </div>
+        </div>
+        <div class="details-container color-container">
+          <div class="article-container">
+            <img
+              src="../assets/old/project-3.jpg"
+              alt="Project 3"
+              class="project-img"
+              data-skills="Python, OpenAI API, NLP"
+            />
+          </div>
+          <h2 class="experience-sub-title project-title">GPT Dream Interpreter</h2>
+          <p>
+            Have your own chatbot read and understand how you feel based on your Dreams! Enter in your dream 
+            and the chatbot will analyze it!
+          </p>
+          <p style="visibility: hidden;"> Play against </p>
+          <div class="btn-container">
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="location.href='https://github.com/natedoesthings/Dream-Interpreter'"
+            >
+              Github
+            </button>
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="location.href='https://github.com/natedoesthings/Dream-Interpreter'"
+            >
+              Live Demo
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <img
+      src="../assets/old/arrow.png"
+      alt="Arrow icon"
+      class="icon arrow"
+      onclick="location.href='./#contact'"
+    />
+  </section>
+  <section id="contact">
+    <p class="section__text__p1">Get in Touch</p>
+    <h1 class="title">Contact Me</h1>
+    <div class="contact-info-upper-container">
+      <div class="contact-info-container">
+        <img
+          src="../assets/old/email.png"
+          alt="Email icon"
+          class="icon contact-icon email-icon"
+        />
+        <p><a href="mailto:nathanaeldtesfaye@gmail.com">Email</a></p>
+      </div>
+      <div class="contact-info-container">
+        <img
+          src="../assets/old/linkedin.png"
+          alt="LinkedIn icon"
+          class="icon contact-icon"
+        />
+        <p><a href="https://www.linkedin.com/in/nathanaeltesfaye/">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <nav>
+      <div class="nav-links-container">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <p>Copyright &#169; 2024 Nathanael Tesfaye. All Rights Reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
